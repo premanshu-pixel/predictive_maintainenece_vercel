@@ -1,7 +1,8 @@
 
 venv/
+.venv/
 __pycache__/
 *.pyc
+node_modules/
 .env
-.streamlit/secrets.toml
-.ipynb_checkpoints/
+.DS_Store
